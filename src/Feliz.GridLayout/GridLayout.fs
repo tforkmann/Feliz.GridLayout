@@ -35,7 +35,7 @@ type GridLayout =
     /// Creates a new ReactGridLayout component.
 
     static member inline gridChart(props: IGridLayoutProp seq) =
-        Interop.reactApi.createElement (Interop.gridLayout, createObj !!props)
+        ReactLegacy.createElement (Interop.gridLayout, createObj !!props)
 
     static member inline layoutElements(layoutElements: 'a array) : IGridLayoutProp = !!("layout" ==> layoutElements)
     static member inline layout props : ILayoutProp = !!(createObj !!props)
@@ -94,7 +94,7 @@ type ResponsiveGridLayout =
     /// Creates a new ReactGridLayout component.
 
     static member inline responsiveGridChart(props: IResponsiveGridLayoutProp seq) =
-        Interop.reactApi.createElement (Interop.responsiveGridLayout, createObj !!props)
+        ReactLegacy.createElement (Interop.responsiveGridLayout, createObj !!props)
 
     static member inline layout props : ILayoutProp = !!(createObj !!props)
 
