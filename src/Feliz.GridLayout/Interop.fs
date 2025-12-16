@@ -13,9 +13,9 @@ module Interop =
     let inline mkBreakPointProp (key: string) (value: obj) : IBreakPointProp = unbox (key, value)
     let inline mkLayoutsProp (key: string) (value: obj) : ILayoutsProp = unbox (key, value)
 
-    let gridLayout : obj = importDefault "react-grid-layout"
-    let gridItem : obj = importDefault "react-grid-layout"
-    let layout : obj = importDefault "react-grid-layout"
-    let responsive : obj = import "Responsive" "react-grid-layout"
-    let widthProvider : obj -> obj = import "WidthProvider" "react-grid-layout"
+    let gridLayout : Feliz.ReactElement = importDefault "react-grid-layout"
+    let gridItem : Feliz.ReactElement = importDefault "react-grid-layout"
+    let layout : Feliz.ReactElement = importDefault "react-grid-layout"
+    let responsive : Feliz.ReactElement = import "Responsive" "react-grid-layout"
+    let widthProvider : Feliz.ReactElement -> Feliz.ReactElement = import "WidthProvider" "react-grid-layout"
     let responsiveGridLayout = widthProvider responsive
